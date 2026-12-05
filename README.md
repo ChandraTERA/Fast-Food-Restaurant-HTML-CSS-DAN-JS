@@ -1,10 +1,4 @@
-# Sarab – Free Fast Food & Restaurant HTML Template
-#### Preview
-
- - [Demo](https://themewagon.github.io/sarab/)
-
-#### Download
- - [Download from ThemeWagon](https://themewagon.com/themes/sarab/)
+# TERAS – Free Fast Food & Restaurant HTML
 
 ## Getting Started
 
