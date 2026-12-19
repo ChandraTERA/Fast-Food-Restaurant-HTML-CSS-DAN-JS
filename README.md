@@ -1,4 +1,4 @@
-# TERAS – Free Fast Food & Restaurant HTML
+# TERAS Bites – Free Fast Food & Restaurant HTML
 
 ## Getting Started
 
