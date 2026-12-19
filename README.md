@@ -4,7 +4,7 @@
 
 1. Clone Repository
 ```
- - Sebagai References download and Copy 
+Sebagai References download and Copy 
 git clone https://github.com/themewagon/sarab.git
 ```
 
